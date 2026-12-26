@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0c18">
+  <meta name="description" content="NEXORA is a social platform for videos, messaging, community and marketplace experiences.">
+  <title>NEXORA — Connect Beyond Limits</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0d0c18;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      width: 100%;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(13, 12, 24, 0.95);
+      border-bottom: 1px solid #29263d;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #a995ff;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #d8d4e9;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #a995ff;
+    }
+
+    .hero {
+      min-height: 570px;
+      padding: 100px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 30%, #34245f 0%, #171329 45%, #0d0c18 80%);
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      letter-spacing: 4px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #a995ff;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #c5c0d7;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #8067f5;
+      color: white;
+      padding: 13px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      background: #9a86ff;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 18px;
+    }
+
+    .section-title span {
+      color: #a995ff;
+    }
+
+    .section-description {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 45px;
+      color: #aaa5bd;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .feature {
+      background: #171625;
+      border: 1px solid #302b49;
+      border-radius: 18px;
+      padding: 28px;
+      transition: 0.2s;
+    }
+
+    .feature:hover {
+      border-color: #8067f5;
+      transform: translateY(-4px);
+    }
+
+    .feature h3 {
+      color: #b6a7ff;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .feature p {
+      color: #aaa5bd;
+      font-size: 15px;
+    }
+
+    .about {
+      background: #12111f;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 780px;
+      margin: 0 auto;
+      color: #bcb7cd;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: #bcb7cd;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background: #090812;
+      border-top: 1px solid #29263d;
+      padding: 30px 8%;
+      text-align: center;
+    }
+
+    footer p {
+      color: #858096;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #b6a7ff;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero {
+        min-height: 480px;
+        padding: 75px 6%;
+      }
+
+      section {
+        padding: 60px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">NEXORA</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>Welcome to <span>NEXORA</span></h1>
+
+      <p>
+        A new social experience bringing videos, conversations,
+        communities and marketplace experiences together.
+      </p>
+
+      <a href="#features" class="button">Explore NEXORA</a>
+    </section>
+
+    <section id="features">
+      <h2 class="section-title">Explore <span>NEXORA</span></h2>
+
+      <p class="section-description">
+        Discover the experiences planned for the NEXORA platform.
+      </p>
+
+      <div class="features">
+
+        <div class="feature">
+          <h3>Videos</h3>
+          <p>
+            Discover and share video content with the NEXORA community.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Messaging</h3>
+          <p>
+            Connect with people through conversations and messaging.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Voice & Video Calls</h3>
+          <p>
+            Stay connected through voice and video communication.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Marketplace</h3>
+          <p>
+            Explore a marketplace experience for discovering products
+            and listings.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title">About <span>Us</span></h2>
+
+      <p>
+        NEXORA is a social platform project focused on bringing
+        communication, video discovery and marketplace experiences
+        into one place. Our goal is to build a simple, accessible
+        and engaging digital community.
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Contact <span>Us</span></h2>
+
+      <p>
+        Have a question or need support?
+      </p>
+
+      <p>
+        Official support contact details will be published here.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NEXORA. All rights reserved.</p>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+
+</body>
+</html>
